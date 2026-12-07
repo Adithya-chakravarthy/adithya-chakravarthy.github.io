@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adithya C</title>
+<meta name="description" content="Adithya C, BMS College of Engineering, Bengaluru. FPGA hardware: fault-attack detection for lightweight cryptography and streaming lookup-table neural networks. Papers, code and data.">
+<style>
+  :root {
+    --bg: #fbfbf9; --text: #1c1c1e; --muted: #5d6066; --rule: #e3e3df;
+    --accent: #0b57d0; --pill: #eef2fb;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #131416; --text: #e7e7e9; --muted: #a2a5ab; --rule: #2a2c30;
+            --accent: #8ab4f8; --pill: #1d2533; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text);
+         font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+  main { max-width: 46rem; margin: 0 auto; padding: 3.5rem 1.4rem 3rem; }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  h1 { font-size: 2.1rem; line-height: 1.2; margin: 0 0 .5rem; letter-spacing: -.01em; }
+  h2 { font-size: .8rem; text-transform: uppercase; letter-spacing: .12em; color: var(--muted);
+       margin: 2.8rem 0 1rem; padding-bottom: .45rem; border-bottom: 1px solid var(--rule); }
+  h3 { font-size: 1.08rem; line-height: 1.4; margin: 0 0 .3rem; }
+  p { margin: 0 0 .9rem; }
+  .aff { color: var(--muted); margin-bottom: .4rem; }
+  .contact a + a::before { content: "·"; color: var(--muted); margin: 0 .55rem; display: inline-block; }
+  .paper { margin: 0 0 2rem; }
+  .meta { color: var(--muted); font-size: .94rem; margin-bottom: .45rem; }
+  .sum { font-size: .97rem; }
+  .links { display: flex; flex-wrap: wrap; gap: .5rem; margin: 0; }
+  .links a { font-size: .86rem; font-weight: 600; padding: .22rem .7rem; border-radius: 999px; background: var(--pill); }
+  .links a:hover { text-decoration: none; filter: brightness(.96); }
+  .code li { margin-bottom: .55rem; }
+  .code { padding-left: 1.2rem; margin: 0; }
+  footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--rule); color: var(--muted); font-size: .88rem; }
+</style>
+</head>
+<body>
+<main>
+
+<header>
+  <h1>Adithya C</h1>
+  <p class="aff">Department of Electronics and Communication Engineering<br>BMS College of Engineering, Bengaluru, India</p>
+  <p class="contact">
+    <a href="mailto:adithyac.ec23@bmsce.ac.in">adithyac.ec23@bmsce.ac.in</a><a href="https://github.com/Adithya-chakravarthy">GitHub</a>
+    <!-- <a href="https://orcid.org/0000-0000-0000-0000">ORCID</a> -->
+  </p>
+</header>
+
+<p>I design FPGA hardware: detection of fault attacks on lightweight cryptography, and small neural networks that make a decision on every sensor sample. Each project below comes with its code, its raw data and a script that recomputes the paper's numbers.</p>
+
+<h2>Papers</h2>
+
+<article class="paper">
+  <h3>StreamLUT: Streaming Weightless Neural Networks for Per-Sample Fault Detection on Small FPGAs</h3>
+  <p class="meta">Adithya C &middot; for <i>IEEE Embedded Systems Letters</i>, December 2026 &middot; the PDF will be posted here once the paper is submitted</p>
+  <p class="sum">A lookup-table (weightless) neural network that reads one raw sensor sample per clock cycle and decides on every sample. On bearings it has never seen, it separates damaged from healthy ones with a macro-F1 of about 0.96, needs no DSP slices or block RAM, fits the smallest Spartan-7, and used 0.46&nbsp;nJ per decision on a Cmod&nbsp;A7 board against 149&nbsp;nJ for an 8-bit CNN.</p>
+  <p class="links">
+    <a href="https://github.com/Adithya-chakravarthy/streamlut">Code and data</a>
+  </p>
+</article>
+
+<article class="paper">
+  <h3>Concurrent Error Detection for Ascon Under Clock Glitches</h3>
+  <p class="meta">Adithya C &middot; submitted to <i>IEEE Embedded Systems Letters</i>, November 2026 (under review)</p>
+  <p class="sum">Fourteen checker configurations around an Ascon-AEAD128 core on an Artix-7 FPGA were exposed to 84,000 on-chip clock glitches. The published S-box checks owed their high coverage to timing effects in the checker, not to their codes; the pipelined group-parity checker proposed here raised an alarm for every code-detectable fault at about one third of the LUT overhead of duplication.</p>
+  <p class="links">
+    <a href="papers/ascon-ced-clock-glitches.pdf">PDF</a>
+    <a href="https://github.com/Adithya-chakravarthy/ascon-glitch-ced">Code and data</a>
+    <a href="https://doi.org/10.5281/zenodo.24495688">Archive (DOI)</a>
+  </p>
+</article>
+
+<footer>
+  <p>The PDFs are the versions submitted for peer review. Updated December 2026.</p>
+</footer>
+
+</main>
+</body>
+</html>
